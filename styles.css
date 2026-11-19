@@ -1,20 +1,92 @@
+/* font import */
+/* @import url('https://fonts.googleapis.com/css2?family=Alyamama:wght@300..900&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Alyamama:wght@300..900&family=Shippori+Mincho&display=swap');
+
 /* http://meyerweb.com/eric/tools/css/reset/
 v2.0 | 20110126
 License: none (public domain)
 */
-html, body, div, span, applet, object, iframe,
-h1, h2, h3, h4, h5, h6, p, blockquote, pre,
-a, abbr, acronym, address, big, cite, code,
-del, dfn, em, img, ins, kbd, q, s, samp,
-small, strike, strong, sub, sup, tt, var,
-b, u, i, center,
-dl, dt, dd, ol, ul, li,
-fieldset, form, label, legend,
-table, caption, tbody, tfoot, thead, tr, th, td,
-article, aside, canvas, details, embed,
-figure, figcaption, footer, header, hgroup, 
-menu, nav, output, ruby, section, summary,
-time, mark, audio, video {
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
     margin: 0;
     padding: 0;
     border: 0;
@@ -22,30 +94,128 @@ time, mark, audio, video {
     font: inherit;
     vertical-align: baseline;
 }
+
 /* HTML5 display-role reset for older browsers */
-article, aside, details, figcaption, figure, 
-footer, header, hgroup, menu, nav, section {
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
     display: block;
 }
+
 body {
     line-height: 1;
 }
-ol, ul {
+
+ol,
+ul {
     list-style: none;
 }
-blockquote, q {
+
+blockquote,
+q {
     quotes: none;
 }
-blockquote:before, blockquote:after,
-q:before, q:after {
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
     content: '';
     content: none;
 }
+
 table {
     border-collapse: collapse;
     border-spacing: 0;
 }
 
+
+
 /* Variables */
+:root {
+    --font-family: 'Agave Pro';
+    --background: ;
+
+    /* base */
+    --accent: var(--gold);
+    --text: var(--black);
+    --main: var(--off-white);
+    --article: var(--brighter-off-white);
+
+    /* light mode */
+    --gold: #D4A243;
+    --black: #000;
+    --off-white: #FDFAF3;
+    --brighter-off-white: #F9F9F9;
+
+    /* dark mode */
+    --lighter-black: #0A0A0A;
+}
 
 /* Main Styles */
+
+body {
+    font-family: 'Shippori Mincho';
+    font-size: 1.2em;
+    color: var(--text);
+    width: 100%;
+    margin: 2em auto;
+    background-color: var(--off-white);
+    background-image: url("https://www.transparenttextures.com/patterns/handmade-paper.png");
+/* This is mostly intended for prototyping; please download the pattern and re-host for production environments. Thank you! */
+}
+
+nav a {
+    color: var(--text);
+    text-transform:uppercase;
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+h2 {
+    font-size: 1.5em;
+}
+
+.character {
+    background-color: purple;
+    margin: 2em;
+    padding: 2em;
+}
+
+section {
+    display: flex;
+}
+
+.episode {
+    background-color: aquamarine;
+        margin: 2em;
+    padding: 2em;
+    
+}
+
+.volume {
+    background-color: blue;
+        margin: 2em;
+    padding: 2em;
+}
+
+footer {
+    background-color: var(--gold);
+    padding: 2em;
+}
+
+small {
+    font-size: .75em;
+    /* text-align: center; */
+}
