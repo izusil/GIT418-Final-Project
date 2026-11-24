@@ -149,9 +149,11 @@ table {
     --text: var(--black);
     --main: var(--off-white);
     --article: var(--brighter-off-white);
+    --shadow: var(--gray);
 
     /* light mode */
     --gold: #D4A243;
+    --gray: #3e3e3e;
     --black: #000;
     --off-white: #FDFAF3;
     --brighter-off-white: #F9F9F9;
@@ -166,11 +168,11 @@ body {
     font-family: 'Shippori Mincho';
     font-size: 1.2em;
     color: var(--text);
+    line-height: 1.25;
     width: 100%;
-    margin: 2em auto;
+    margin: 0 auto;
     background-color: var(--off-white);
     background-image: url("https://www.transparenttextures.com/patterns/handmade-paper.png");
-/* This is mostly intended for prototyping; please download the pattern and re-host for production environments. Thank you! */
 }
 
 nav a {
@@ -185,6 +187,14 @@ h1 {
 
 h2 {
     font-size: 1.5em;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: solid 2px var(--text) underline;
+    margin: .25em 1em;
+}
+
+h2::after {
+    content: "\00a0\00a0\00a0\00a0\00a0\00a0\00a0";
 }
 
 .character {
@@ -204,11 +214,95 @@ section {
     
 }
 
+/* Volumes Cards Styling */
+
 .volume {
-    background-color: blue;
-        margin: 2em;
+    display: flex;
+    flex-direction: row-reverse;
+    background-color: var(--article);
+    box-shadow: var(--shadow) -4px 4px 2px;
+    border: var(--accent) 4px solid;
+    margin: 2em;
     padding: 2em;
 }
+
+.volume .info {
+    display: flex;
+    flex-direction: column;
+    margin: 0 2em;
+}
+
+.volume h3 {
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+.volume .secondary {
+    color: var(--accent);
+    font-size: .8em;
+    margin: .5em 0;
+}
+
+.volume p {
+    margin: .4em 0 1.5em;
+}
+
+.volume a {
+    display: inline-block;
+    font-size: 1.2em;
+    color: var(--text);
+    font-weight: bold;
+    text-decoration: none;
+    background-color: var(--accent);
+    padding: .5em 2em;
+    align-self: center;
+    border-radius: 3px;
+    transition: transform 150ms ease-in;
+}
+
+.volume a:focus, .volume a:hover {
+    transform: scale(1.1);
+}
+
+.volume img {
+    display: block;
+    max-height: 500px;
+    width: auto;
+    border: var(--accent) 2px solid;
+    margin: auto .5em;
+}
+
+/* Episodes styling */
+
+.episode {
+    display: flex;
+    flex-direction: column-reverse;
+    background-color: var(--article);
+    box-shadow: var(--shadow) -4px 4px 2px;
+    border: var(--accent) 4px solid;
+    margin: 1em;
+    padding: 1.5em;
+}
+
+.episode img {
+    max-width: 400px;
+    height: auto;
+    border: var(--accent) 2px solid;
+    border-radius: 4px;
+    margin: 0 auto;
+}
+
+.episode h3 {
+    font-size: 1.25rem;
+    margin: .5em 0;
+    font-weight: bold;
+}
+
+.episode .secondary {
+    color: var(--accent);
+}
+
+
 
 footer {
     background-color: var(--gold);
