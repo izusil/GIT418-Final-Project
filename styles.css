@@ -168,6 +168,20 @@ table {
     	display: none;
 }
 
+/* styling for tooltip */
+ .ui-tooltip {
+    padding: 8px 8px;
+    max-width: 400px;
+    color: var(--accent);
+    text-align: center;
+    font-size: 4rem;
+    background-color: var(--main);
+    background-image: url("https://www.transparenttextures.com/patterns/handmade-paper.png");
+    border-radius: 4px;
+    text-transform: uppercase;
+    box-shadow: -2px 2px 2px var(--lighter-black);
+  }
+
 body {
     font-family: 'Shippori Mincho';
     font-size: 1em;
