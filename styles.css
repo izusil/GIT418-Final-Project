@@ -152,7 +152,7 @@ table {
     --shadow: var(--gray);
 
     /* light mode */
-    --gold: #D4A243;
+    --gold: #d49520;
     --gray: #3e3e3e;
     --black: #000;
     --off-white: #FDFAF3;
@@ -166,7 +166,7 @@ table {
 
 body {
     font-family: 'Shippori Mincho';
-    font-size: 1.2em;
+    font-size: 1em;
     color: var(--text);
     line-height: 1.25;
     width: 100%;
@@ -175,27 +175,111 @@ body {
     background-image: url("https://www.transparenttextures.com/patterns/handmade-paper.png");
 }
 
-nav a {
-    color: var(--text);
-    text-transform:uppercase;
-    text-decoration: none;
+main {
+    width: 88%;
+    margin: 0 auto;
+    outline: red 3px solid;
 }
 
 h1 {
-    font-size: 2em;
+    max-width: 39rem;
+    display: block;
+    margin: .5rem auto;
+}
+
+a>img {
+    max-width: 100%;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+/* TODO: best way to move toggle between two nav elements? */
+
+nav a {
+    color: var(--text);
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+nav li {
+    transition: transform 150ms ease;
+}
+
+nav li:hover, nav li:focus {
+    transform: scale(1.1);
+}
+
+#themeToggle {
+    background-color: var(--accent);
+    color: var(--text);
+    border: none;
+    font-size: 1.25rem;
+    content: "";
+    border-radius: 16rem;
+    padding: .25rem .5rem;
+    position: absolute;
+    top: 20px;
+    left: 500px;
+    transition:
+        color 300ms,
+        background-color 300ms;
+}
+
+#themeToggle:hover {
+    background-color: var(--text);
+    color: var(--main);
+
 }
 
 h2 {
-    font-size: 1.5em;
+    font-size: 1.75em;
     font-weight: bold;
     text-transform: uppercase;
     text-decoration: solid 2px var(--text) underline;
-    margin: .25em 1em;
+    margin: .25em .5em;
 }
 
 h2::after {
     content: "\00a0\00a0\00a0\00a0\00a0\00a0\00a0";
 }
+
+.tagline {
+    color: var(--accent);
+}
+
+.story {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.story p {
+    margin: 1em;
+    max-width: 38em;
+}
+
+.img {
+    max-width: 46em;
+}
+
+.story img {
+    width: 100%;
+    border: var(--accent) 2px solid;
+    flex-grow: 2;
+    flex-basis: 0;
+}
+
+
+
 
 .character {
     background-color: purple;
@@ -205,13 +289,7 @@ h2::after {
 
 section {
     display: flex;
-}
-
-.episode {
-    background-color: aquamarine;
-        margin: 2em;
-    padding: 2em;
-    
+    flex-wrap: wrap;
 }
 
 /* Volumes Cards Styling */
@@ -219,17 +297,20 @@ section {
 .volume {
     display: flex;
     flex-direction: row-reverse;
+    align-items: center;
     background-color: var(--article);
     box-shadow: var(--shadow) -4px 4px 2px;
     border: var(--accent) 4px solid;
     margin: 2em;
     padding: 2em;
+    /* max-height: 35em; */
 }
 
 .volume .info {
     display: flex;
     flex-direction: column;
     margin: 0 2em;
+    min-width: 18em;
 }
 
 .volume h3 {
@@ -245,6 +326,7 @@ section {
 
 .volume p {
     margin: .4em 0 1.5em;
+    max-width: 26em;
 }
 
 .volume a {
@@ -260,16 +342,17 @@ section {
     transition: transform 150ms ease-in;
 }
 
-.volume a:focus, .volume a:hover {
+.volume a:focus,
+.volume a:hover {
     transform: scale(1.1);
 }
 
 .volume img {
-    display: block;
-    max-height: 500px;
+    /* display: inline-block; */
+    max-height: 25em;
     width: auto;
     border: var(--accent) 2px solid;
-    margin: auto .5em;
+    margin: 0 .25em;
 }
 
 /* Episodes styling */
@@ -280,7 +363,7 @@ section {
     background-color: var(--article);
     box-shadow: var(--shadow) -4px 4px 2px;
     border: var(--accent) 4px solid;
-    margin: 1em;
+    margin: 2em;
     padding: 1.5em;
 }
 
@@ -296,10 +379,12 @@ section {
     font-size: 1.25rem;
     margin: .5em 0;
     font-weight: bold;
+
 }
 
 .episode .secondary {
-    color: var(--accent);
+    color: var(--text);
+    font-size: 1.15em;
 }
 
 
