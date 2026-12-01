@@ -6,100 +6,132 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
     <title>Witch Hat Atelier</title>
+    <script type="module" src="./script.js" defer></script>
+
 </head>
 
 <body>
     <header>
         <h1><a href="#"><img src="images/logo_yoko.png" alt="Witch Hat Atelier"></a></h1>
+        <nav>
+            <ul>
+                <li><a href="#">Story</a></li>
+                <li><a href="#">Characters</a></li>
+                <li><a href="#">Volumes</a></li>
+                <li><a href="#">Episodes</a></li>
+            </ul>
+
+        </nav>
+        <button id=themeToggle aria-label="Toggle dark and light mode">☀</button>
+        <img src="images/Coco_Header.png" alt="Coco, backlit by a sunflare during sunset.">
         <!-- referenced from official WHA website -->
     </header>
-    <nav>
-        <ul>
-            <li><a href="#">Story</a></li>
-            <li><a href="#">Characters</a></li>
-            <li><a href="#">Volumes</a></li>
-            <li><a href="#">Episodes</a></li>
-        </ul>
-        <button id=themeToggle aria-label="Toggle dark and light mode">☀</button>
-    </nav>
+
     <main id="main">
-       <div> <h2>Story</h2>
-        <div class="story">
-            <div class="summary">
-                <p class="tagline">A worldwide sensation! Over 9 million copies sold!</p>
-                <p>"Magic"—a crucial element for people to live an abundant life—a handy miracle. However, witches are the only ones who can cast magic, and ordinary people must not witness their casting.</p>
-                <p>Such is the rule of this world.</p>
-                <p>Yet, Coco, a young girl living in a small village, has always dreamed of becoming a witch.</p>
-                <p>One day, when a young witch named Qifrey visits the village, Coco secretely watches him and uncovers a great secret, an absolute secret that witches hid from the world: anyone can use magic if they draw a Casting Seal with special tools. </p>
-                <p>Born as an Outsider, Coco becomes Qifrey's apprentice and begins her study of magic. And as she learns and grows alongside her fellow apprentices in the atelier, she gradually steps into the secretive world of witches.</p>
+        <div>
+            <h2>Story</h2>
+            <div class="story">
+                <div class="summary">
+                    <p class="tagline">A worldwide sensation! Over 9 million copies sold!</p>
+                    <p>"Magic"—a crucial element for people to live an abundant life—a handy miracle. However, witches are the only ones who can cast magic, and ordinary people must not witness their casting.</p>
+                    <p>Such is the rule of this world.</p>
+                    <p>Yet, Coco, a young girl living in a small village, has always dreamed of becoming a witch.</p>
+                    <p>One day, when a young witch named Qifrey visits the village, Coco secretely watches him and uncovers a great secret, an absolute secret that witches hid from the world: anyone can use magic if they draw a Casting Seal with special tools. </p>
+                    <p>Born as an Outsider, Coco becomes Qifrey's apprentice and begins her study of magic. And as she learns and grows alongside her fellow apprentices in the atelier, she gradually steps into the secretive world of witches.</p>
+                </div>
+                <div class="img"><img src="images/Anime_Background.jpg" alt="An illustration of a small, medival-inspired village at sunset."></div>
             </div>
-            <div class="img"><img src="images/Anime_Background.jpg" alt="An illustration of a small, medival-inspired village at sunset."></div>
-        </div></div>
-        <div><h2>Characters</h2>
-        <section>
-            <article class="character">
-                <h3>Coco</h3>
-                <img src="#" alt="Character Image">
-            </article>
-            <article class="character">
-                <h3>Aggot</h3>
-                <img src="#" alt="Character Image">
-            </article>
-            <article class="character">
-                <h3>Tetia</h3>
-                <img src="#" alt="Character Image">
-            </article>
-            <article class="character">
-                <h3>Riche</h3>
-                <img src="#" alt="Character Image">
-            </article>
-
-            <article class="character">
-                <h3>Qifrey</h3>
-                <img src="#" alt="Character Image">
-            </article>
-
-            <article class="character">
-                <h3>Olruggio</h3>
-                <img src="#" alt="Character Image">
-            </article>
-        </section></div>
-
-       <div> <h2>Volumes</h2>
-        <section>
-            <article class="volume">
-                <div class="info">
-                    <h3>Volume 1</h3>
-                    <p class="secondary">Date Released</p>
-                    <p>In a world where everyone takes wonders like magic spells and dragons for granted, Coco is a girl with a simple dream: She wants to be a witch. But everybody knows magicians are born, not made, and Coco was not born with a gift for magic. Resigned to her un-magical life, Coco is about to give up on her dream to become a witch…until the day she meets Qifrey, a mysterious, traveling magician. After secretly seeing Qifrey perform magic in a way she’s never seen before, Coco soon learns what everybody “knows” might not be the truth, and discovers that her magical dream may not be as far away as it may seem…</p>
-                    <a href="#">Purchase</a>
+        </div>
+        <div>
+            <h2>Characters</h2>
+            <section>
+                <div id="carousel">
+                    <div>
+                        <!-- <h3>Coco</h3> -->
+                        <img src="images/Anime_Profile_Coco.png" alt="Fullbody of Coco" title="Coco" >
+                        <!-- <h3>Aggot</h3> -->
+                        <img src="images/Anime_Profile_Agott.png" alt="Fullbody of Aggot" title="Aggot"  class="hidden" >
+                        <!-- <h3>Tetia</h3> -->
+                        <img src="images/Anime_Profile_Tetia.png" alt="Fullbody of Tetia" title="Tetia"  class="hidden">
+                        <!-- <h3>Riche</h3> -->
+                        <img src="images/Anime_Profile_Richeh.png" alt="Fullbody of Riche" title="Riche"  class="hidden">
+                        <!-- <h3>Qifrey</h3> -->
+                        <img src="images/Anime_Profile_Qifrey.png" alt="Fullbody of Qifrey" title="Qifrey"  class="hidden">
+                        <!-- <h3>Olruggio</h3> -->
+                        <img src="images/Anime_Profile_Olruggio.png" alt="Fullbody of Olruggio" title="Olruggio"  class="hidden">
+                    </div>
+                    <div id="buttons">
+                        <button id="prev" aria-label="Previous Slide">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-player-skip-back">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M19.496 4.136l-12 7a1 1 0 0 0 0 1.728l12 7a1 1 0 0 0 1.504 -.864v-14a1 1 0 0 0 -1.504 -.864z" />
+                                <path d="M4 4a1 1 0 0 1 .993 .883l.007 .117v14a1 1 0 0 1 -1.993 .117l-.007 -.117v-14a1 1 0 0 1 1 -1z" />
+                            </svg>
+                        </button>
+                        <button id="play" aria-label="Play Carousel">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-player-play" id="play-svg">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z" />
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-player-pause hidden" id="pause-svg">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z" />
+                                <path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z" />
+                            </svg>
+                        </button>
+                        <button id="next" aria-label="Next Slide">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-player-skip-forward">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M3 5v14a1 1 0 0 0 1.504 .864l12 -7a1 1 0 0 0 0 -1.728l-12 -7a1 1 0 0 0 -1.504 .864z" />
+                                <path d="M20 4a1 1 0 0 1 .993 .883l.007 .117v14a1 1 0 0 1 -1.993 .117l-.007 -.117v-14a1 1 0 0 1 1 -1z" />
+                            </svg>
+                        </button>
+                    </div>
                 </div>
-                <img src="/images/Volume_1_Cover_English.jpg" alt="Volume 1">
-            </article>
-            <article class="volume">
-                <div class="info">
-                    <h3>Test Volume</h3>
-                    <p class="secondary">Date Released</p>
-                    <p>What</p>
-                    <a href="#">Purchase</a>
-                </div>
-                <!-- <img src="/images/Volume_1_Cover_English.jpg" alt="Volume 1"> -->
-            </article>
-        </section></div>
-        <div><h2>Episodes</h2>
-        <section>
-            <article class="episode">
-                <div class="info">
-                    <h3>Episode 1</h3>
-                    <p class="secondary">The Magic That Started Everything</p>
-                </div>
-                <img src="/images/Anime_S1E01_Coco's_first_spell.png" alt="placeholder image">
-            </article>
-        </section></div>
+
+            </section>
+        </div>
+
+        <div>
+            <h2>Volumes</h2>
+            <section>
+                <article class="volume">
+                    <div class="info">
+                        <h3>Volume 1</h3>
+                        <p class="secondary">Date Released</p>
+                        <p>In a world where everyone takes wonders like magic spells and dragons for granted, Coco is a girl with a simple dream: She wants to be a witch. But everybody knows magicians are born, not made, and Coco was not born with a gift for magic. Resigned to her un-magical life, Coco is about to give up on her dream to become a witch…until the day she meets Qifrey, a mysterious, traveling magician. After secretly seeing Qifrey perform magic in a way she’s never seen before, Coco soon learns what everybody “knows” might not be the truth, and discovers that her magical dream may not be as far away as it may seem…</p>
+                        <a href="#">Purchase</a>
+                    </div>
+                    <img src="/images/Volume_1_Cover_English.jpg" alt="Volume 1">
+                </article>
+                <article class="volume">
+                    <div class="info">
+                        <h3>Test Volume</h3>
+                        <p class="secondary">Date Released</p>
+                        <p>What</p>
+                        <a href="#">Purchase</a>
+                    </div>
+                    <!-- <img src="/images/Volume_1_Cover_English.jpg" alt="Volume 1"> -->
+                </article>
+            </section>
+        </div>
+        <div>
+            <h2>Episodes</h2>
+            <section>
+                <article class="episode">
+                    <div class="info">
+                        <h3>Episode 1</h3>
+                        <p class="secondary">The Magic That Started Everything</p>
+                    </div>
+                    <img src="/images/Anime_S1E01_Coco's_first_spell.png" alt="placeholder image">
+                </article>
+            </section>
+        </div>
     </main>
     <footer><small>Made by izusil | Fall 2026</small>
-    <small>Images and Text from Witch Hat Atelier's Official Site & Official Material</small>
-<small>Some text has been edited</small></footer>
+        <small>Images and Text from Witch Hat Atelier's Official Site & Official Material</small>
+        <small>Text has been edited</small>
+    </footer>
 </body>
 
 </html>

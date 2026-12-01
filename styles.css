@@ -164,6 +164,10 @@ table {
 
 /* Main Styles */
 
+.hidden {
+    	display: none;
+}
+
 body {
     font-family: 'Shippori Mincho';
     font-size: 1em;
@@ -171,14 +175,30 @@ body {
     line-height: 1.25;
     width: 100%;
     margin: 0 auto;
-    background-color: var(--off-white);
+    background-color: var(--main);
     background-image: url("https://www.transparenttextures.com/patterns/handmade-paper.png");
 }
 
 main {
-    width: 88%;
+    max-width: 1280px;
     margin: 0 auto;
-    outline: red 3px solid;
+    margin-top: 2rem;
+}
+
+footer {
+        font-size: .75rem;
+    text-align: center;
+}
+
+small {
+    display: block;
+    margin: .25rem;
+}
+
+header img {
+    display: block;
+    max-width: 1280px;
+    margin: .5rem auto;
 }
 
 h1 {
@@ -264,7 +284,7 @@ h2::after {
 
 .story p {
     margin: 1em;
-    max-width: 38em;
+    max-width: 30em;
 }
 
 .img {
@@ -279,12 +299,22 @@ h2::after {
 }
 
 
+/* characters */
 
+#carousel {
+    margin: 0 auto;
+    margin-top: 2em;
+}
 
-.character {
-    background-color: purple;
-    margin: 2em;
-    padding: 2em;
+#carousel img {
+    max-width: 68em;
+    margin: 1em auto;
+    outline: var(--accent) 4px solid;
+}
+
+#buttons {
+    text-align: center;
+    margin: .5em auto;
 }
 
 section {
@@ -310,7 +340,8 @@ section {
     display: flex;
     flex-direction: column;
     margin: 0 2em;
-    min-width: 18em;
+    min-width: 8em;
+    max-width: 24em;
 }
 
 .volume h3 {
