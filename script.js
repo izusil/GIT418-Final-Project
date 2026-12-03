@@ -119,40 +119,35 @@ function displayEpisodes(data) {
 }
 
 // the theme switcher. ouuuuhhhhg this is why this assigment is late yuck
-
-/* The theme and colors
-    :root {
-    --font-family: 'Agave Pro';
-    --background: ;
-
-    // /* base */
-// --accent: var(--gold);
-// --text: var(--black);
-// --main: var(--off-white);
-// --article: var(--brighter-off-white);
-// --shadow: var(--gray);
-
-// /* light mode */
-// --gold: #d49520;
-// --gray: #3e3e3e;
-// --black: #000;
-// --off-white: #FDFAF3;
-// --brighter-off-white: #F9F9F9;
-
-// /* dark mode */
-// --lighter-black: #0A0A0A;
-// */
-
-// this function should be exported as part of this module
+// a variable to allow the button to toggle
+let currentTheme = "light";
+// checking if there's a local variable and changing depending on it
+if(localStorage.getItem("theme")){
+  // im thinking this is unneccesary cause the site loads light on default anyway but let's just be sure
+  if(localStorage.getItem("theme") == "light"){
+    updatetoLight();
+  }else{
+    updatetoDark();
+  }
+}
+// the function that decides which theme updater to call and also sets what the current theme is and sets the local variables
 function updateTheme() {
 
-  // get the root element (usually the HTML tag in the file)
+  if(currentTheme == "light"){
+    updatetoDark();
+    currentTheme = "dark";
+    localStorage.setItem("theme", "dark");
+  }else{
+    updatetoLight();
+    currentTheme = "light";
+    localStorage.setItem("theme", "light");
+  }
+
+};
 
 
-
-  // let activethemebutton = document.getElementById("themeToggle");
-
-  // // update root variables to theme colors
+// the following two are the functions that actually change the colors and images
+  function updatetoDark(){
   $(":root").css("--text", "var(--off-white)");
   $(":root").css("--main", "var(--black");
   $(":root").css("--article", "var(--gray)");
@@ -160,6 +155,7 @@ function updateTheme() {
   $("#logo").attr("src", "images/logo_yoko_invert.png");
   $("#bigboy").attr("src", "images/Chapter_001_Cover.png");
   $("#deco").attr("src", "images/Chapter_014_Cover.jpeg.jpeg");
+  $("#deco").attr("alt", "A black-and-white illustration of Qifrey standing in the plains. Mountains and clouds are seen in the distance.");
 
   $("#coco").attr("src", "images/characters/Volume_01_Coco_Illustration.jpg");
   $("#aggot").attr("src", "images/characters/Volume_01_Agott_Illustration.jpg");
@@ -167,44 +163,25 @@ function updateTheme() {
   $("#riche").attr("src", "images/characters/Volume_01_Richeh_Illustration.jpg");
   $("#qifrey").attr("src", "images/characters/Volume_02_Qifrey_Illustration.jpg");
   $("#olruggio").attr("src", "images/characters/Volume_02_Olruggio_Illustration.jpg");
+}
 
+  function updatetoLight(){
+  $(":root").css("--text", "var(--black)");
+  $(":root").css("--main", "var(--off-white");
+  $(":root").css("--article", "var(--brighter-off-white)");
 
+  $("#logo").attr("src", "images/logo_yoko.png");
+  $("#bigboy").attr("src", "images/Anime-Key-Visual-2.png");
+  $("#deco").attr("src", "images/Anime_Background.jpg");
+  $("#deco").attr("alt", "An illustration of a small, medival-inspired village at sunset.");
 
-
-
-
-
-
-  // if (localStorage.getItem("activetheme")) {
-  //     activethemebutton.value = localStorage.getItem("activetheme")
-  // }
-
-  // if (localStorage.getItem("activetheme") = "light") {
-  //     activethemebutton.val("light");
-  //     // update root variables to theme colors
-  //     root.style.setProperty("--text", "var(--black)");
-  //     root.style.setProperty("--main", "var(--off-white");
-  //     root.style.setProperty("--article", "var(--brighter-off-white)");
-
-  //     $("#logo").attr("src", "images/logo_yoko.png");
-  // } else {
-  //     activethemebutton.val("dark");
-  //     // update root variables to theme colors
-  //     root.style.setProperty("--text", "var(--off-white)");
-  //     root.style.setProperty("--main", "var(--black");
-  //     root.style.setProperty("--article", "var(--gray)");
-
-  //     $("#logo").attr("src", "images/logo_yoko_invert.png");
-  //     // make separate functions for light/dark mode, on page load, check separate variables
-  // }
-
-};
-
-
-
-
-
-
+  $("#coco").attr("src", "images/characters/Anime_Profile_Coco.png");
+  $("#aggot").attr("src", "images/characters/Anime_Profile_Agott.png");
+  $("#tetia").attr("src", "images/characters/Anime_Profile_Tetia.png");
+  $("#riche").attr("src", "images/characters/Anime_Profile_Richeh.png");
+  $("#qifrey").attr("src", "images/characters/Anime_Profile_Qifrey.png");
+  $("#olruggio").attr("src", "images/characters/Anime_Profile_Olruggio.png");
+}
 
 
 
@@ -216,4 +193,4 @@ function updateTheme() {
 
 
 // handler attatch for theme button
-$("#themeToggle").on("click", updateTheme)
+$("#themeToggle").on("click", updateTheme);

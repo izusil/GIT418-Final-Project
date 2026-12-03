@@ -183,6 +183,10 @@ table {
     box-shadow: -2px 2px 2px var(--lighter-black);
   }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Shippori Mincho';
     font-size: .98em;
