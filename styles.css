@@ -155,7 +155,7 @@ table {
     --gold: #d49520;
     --gray: #3e3e3e;
     --black: #000;
-    --off-white: #FDFAF3;
+    --off-white: #fffdf7;
     --brighter-off-white: #F9F9F9;
 
     /* dark mode only*/
@@ -328,15 +328,12 @@ h2::after {
 
 }
 
-section {
-    display: flex;
-    flex-wrap: wrap;
-}
-
 /* Volumes Cards Styling */
 
 #volSec,
 #epiSec {
+    display: flex;
+    flex-wrap: wrap;
     margin: 2em 1em;
     justify-content: center;
 }
