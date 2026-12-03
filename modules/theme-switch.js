@@ -53,6 +53,7 @@ export function updateTheme(e) {
         root.style.setProperty("--article", "var(--gray)");
 
         $("#logo").attr("src", "images/logo_yoko_invert.png");
+        // make separate functions for light/dark mode, on page load, check separate variables
     }
 
 }
