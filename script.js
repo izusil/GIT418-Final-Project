@@ -1,3 +1,8 @@
+"use strict"
+
+// okay, so, sometimes on page load there'll be a randomly injected word at the bottom, below the footer??? i don't know what that's about and what shows up isn't consistant, either. so. um. okay??? i guess that might as well happen?????
+
+
 // swiper, just following docs and adding settisn for fun
 const swiper = new Swiper('.swiper', {
   // Optional parameters
@@ -34,6 +39,7 @@ const swiper = new Swiper('.swiper', {
 });
 
 // calling the tootltip, follows mouse
+// shows up when hovering over character images and the purchase button
 $(function () {
   $(document).tooltip({
     track: true
@@ -72,7 +78,7 @@ function displayVolumes(data) {
           <h3>${volume.title}</h3>
           <p class="secondary">${volume.release}</p>
           <p>${volume.summary}</p>
-          <a href="#">Purchase</a>
+          <a href="#" title="This just links back to top">Purchase</a>
       </div>
       <img src="${volume.cover}" alt="${volume.alt}">
   </article>

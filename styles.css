@@ -158,30 +158,26 @@ table {
     --off-white: #FDFAF3;
     --brighter-off-white: #F9F9F9;
 
-    /* dark mode */
+    /* dark mode only*/
     --lighter-black: #0A0A0A;
 }
 
 /* Main Styles */
 
-.hidden {
-    	display: none;
-}
-
 /* styling for tooltip */
- .ui-tooltip {
+.ui-tooltip {
     z-index: 5;
     padding: 8px 8px;
     max-width: 300px;
     color: var(--accent);
     text-align: center;
-    font-size: 3rem;
+    font-size: 2rem;
     background-color: var(--article);
     background-image: url("https://www.transparenttextures.com/patterns/handmade-paper.png");
     border-radius: 4px;
     text-transform: uppercase;
     box-shadow: -2px 2px 2px var(--lighter-black);
-  }
+}
 
 html {
     scroll-behavior: smooth;
@@ -205,7 +201,7 @@ main {
 }
 
 footer {
-        font-size: .75rem;
+    font-size: .75rem;
     text-align: center;
 }
 
@@ -250,10 +246,12 @@ nav li {
     transition: transform 150ms ease;
 }
 
-nav li:hover, nav li:focus {
+nav li:hover,
+nav li:focus {
     transform: scale(1.1);
 }
 
+/* the button  */
 #themeToggle {
     background-color: var(--accent);
     color: var(--text);
@@ -262,7 +260,6 @@ nav li:hover, nav li:focus {
     content: "";
     border-radius: 16rem;
     width: 32px;
-    /* position: absolute; */
     aspect-ratio: 1/1;
     transition:
         color 300ms,
@@ -289,6 +286,7 @@ h2::after {
 
 .tagline {
     color: var(--accent);
+    font-size: 1.25em;
 }
 
 .story {
@@ -296,7 +294,7 @@ h2::after {
     flex-wrap: wrap;
     align-content: center;
     margin: 0 auto;
-    justify-content:space-around;
+    justify-content: space-around;
 }
 
 .story p {
@@ -320,13 +318,14 @@ h2::after {
 
 .swiper {
     margin-top: 1.5em;
-  width: 90%;
-  height: 650px;
+    width: 90%;
+    height: 650px;
 }
 
 .swiper img {
     height: 560px;
     border-radius: 8px;
+
 }
 
 section {
@@ -336,8 +335,9 @@ section {
 
 /* Volumes Cards Styling */
 
-#volSec, #epiSec {
-    margin: 2em;
+#volSec,
+#epiSec {
+    margin: 2em 1em;
     justify-content: center;
 }
 
@@ -350,9 +350,16 @@ section {
     box-shadow: var(--shadow) -4px 4px 2px;
     border: var(--accent) 4px solid;
     margin: .75em;
-    padding: 2em;
+    padding: 2em 1.5em;
     width: 550px;
+    transition: transform 200ms ease-in;
     /* max-height: 35em; */
+}
+
+/* putting this here so that it's just. easier. it's the same effect and crtl+f exists */
+.volume:hover,
+.episode:hover {
+    transform: scale(1.025);
 }
 
 .volume .info {
@@ -417,6 +424,7 @@ section {
     margin: .75em;
     padding: 1.5em;
     width: 300px;
+    transition: transform 200ms ease-in;
 }
 
 .episode img {
