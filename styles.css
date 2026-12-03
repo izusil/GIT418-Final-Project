@@ -170,12 +170,13 @@ table {
 
 /* styling for tooltip */
  .ui-tooltip {
+    z-index: 5;
     padding: 8px 8px;
-    max-width: 400px;
+    max-width: 300px;
     color: var(--accent);
     text-align: center;
-    font-size: 4rem;
-    background-color: var(--main);
+    font-size: 3rem;
+    background-color: var(--article);
     background-image: url("https://www.transparenttextures.com/patterns/handmade-paper.png");
     border-radius: 4px;
     text-transform: uppercase;
@@ -271,11 +272,11 @@ nav li:hover, nav li:focus {
 }
 
 h2 {
-    font-size: 1.75em;
+    font-size: 2em;
     font-weight: bold;
     text-transform: uppercase;
     text-decoration: solid 2px var(--text) underline;
-    margin: .25em .5em;
+    margin: 2em 1em;
 }
 
 h2::after {
@@ -313,20 +314,14 @@ h2::after {
 
 /* characters */
 
-#carousel {
-    margin: 0 auto;
-    margin-top: 2em;
+.swiper {
+  width: 90%;
+  height: 650px;
 }
 
-#carousel img {
-    max-width: 68em;
-    margin: 1em auto;
-    outline: var(--accent) 4px solid;
-}
-
-#buttons {
-    text-align: center;
-    margin: .5em auto;
+.swiper img {
+    border: red solid 5px;
+    height: 560px;
 }
 
 section {
