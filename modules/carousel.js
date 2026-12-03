@@ -7,7 +7,7 @@
 // The slides/images after the first one should have the hidden class added to them so only one shows at a time
 
 // this function should be exported as part of this module
-// TO DO
+// change to the slick carousel
 export function createCarousel(id){
 	// grab the slides
 	let slides = document.querySelectorAll(`#${id} img`);
